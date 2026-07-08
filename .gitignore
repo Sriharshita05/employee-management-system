@@ -1,0 +1,17 @@
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Laravel
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/storage/logs/
+backend/bootstrap/cache/*.php
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
